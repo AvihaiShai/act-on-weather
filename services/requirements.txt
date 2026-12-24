@@ -2,11 +2,11 @@
 # runtime never reaches a package index.
 -r common/requirements.txt
 
-fastapi==0.141.1
-starlette==1.7.0
-uvicorn[standard]==0.54.0
+fastapi==0.168.3
+starlette==1.11.2
+uvicorn[standard]==0.58.0
 
 # Prometheus instrumentation (services/common/metrics.py). It lives here and
 # not in common/requirements.txt because it is a service-layer concern: the
 # shared library defines the metrics, but only a running service exports them.
-prometheus-client==0.26.0
+prometheus-client==0.27.0
